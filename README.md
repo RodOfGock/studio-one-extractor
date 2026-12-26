@@ -155,4 +155,3 @@ I originally wrote a version of this script a couple of years ago to document my
 I recently dug the code out and tested it against original projects from Studio One 3 through version 7. It works well for finding the information I need without opening a song.
 
 My approach was to run the script against each project and keep the resulting Markdown files together in a separate folder. Whenever I needed to check something, I could simply open the relevant file instead of the song.
-# studio-one-extractor
