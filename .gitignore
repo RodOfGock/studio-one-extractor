@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated reports
+extractions/
+
+# Studio One projects may contain private data
+*.song
+
+# Local editor and macOS settings
+.vscode/
+.DS_Store
+tempCodeRunnerFile.py
