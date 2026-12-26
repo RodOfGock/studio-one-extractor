@@ -1,3 +1,10 @@
+"""Run with: python3 -m unittest -v test_studio_one_extractor
+
+Tests use temporary, synthetic song files to check output formats, track values,
+and timeline reporting. Tkinter must be installed, but no file picker is opened
+and no real Studio One projects are needed.
+"""
+
 import contextlib
 import io
 import json

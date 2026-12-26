@@ -98,6 +98,16 @@ The Markdown file provides a readable project summary, an audio-properties table
 
 Where the time format and initial time signature are known, positions are shown as one-based bars and beats and section lengths as bars. Other values are shown in their original units instead of being guessed, including positions after a time-signature change. Markers outside the song's Start and End bounds are retained and labelled.
 
+## Running Tests
+
+From the project directory, run:
+
+```bash
+python3 -m unittest -v test_studio_one_extractor
+```
+
+The tests use temporary, synthetic song files to check output formats, track values, and timeline reporting. Tkinter must be installed, but the tests do not open a file picker or require real Studio One projects.
+
 ## Python API
 
 The extractor can also be used as a Python module:
